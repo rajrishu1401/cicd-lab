@@ -26,7 +26,9 @@ phases:
 
 artifacts:
   files:
-    - '**/*'
+    - 'index.html'
+    - 'style.css'
+    - 'script.js'
   name: cicd-pipeline-artifacts
   
 cache:
