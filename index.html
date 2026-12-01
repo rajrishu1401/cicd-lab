@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CI/CD Pipeline Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to CI/CD Pipeline Demo</h1>
+            <p class="subtitle">Automated Deployment with AWS CodePipeline</p>
+        </header>
+        
+        <main>
+            <section class="info-card">
+                <h2>About This Application</h2>
+                <p>This is a simple web application deployed using AWS CI/CD pipeline.</p>
+                <p>Technologies used:</p>
+                <ul>
+                    <li>GitHub for source control</li>
+                    <li>AWS CodePipeline for orchestration</li>
+                    <li>AWS CodeBuild for building</li>
+                    <li>Amazon S3 for hosting</li>
+                </ul>
+            </section>
+
+            <section class="info-card">
+                <h2>Pipeline Features</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h3>🚀 Automated Deployment</h3>
+                        <p>Push code to GitHub and watch it deploy automatically</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🔄 Continuous Integration</h3>
+                        <p>CodeBuild processes and validates every change</p>
+                    </div>
+                    <div class="feature">
+                        <h3>📦 Static Hosting</h3>
+                        <p>Served from S3 with high availability</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-card">
+                <h2>Deployment Status</h2>
+                <div id="status" class="status">
+                    <p>✅ Application successfully deployed via CI/CD pipeline!</p>
+                    <p class="timestamp" id="timestamp"></p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Deployed automatically through AWS CI/CD Pipeline</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
